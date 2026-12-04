@@ -122,7 +122,7 @@ Yes. The model name is `MiniMax-M4`, the same as on MiniMax's own API.
 
 ### Can I turn thinking off?
 
-No. MiniMax M4 always thinks, and a request that turns thinking off (`reasoning_effort: "none"`, or `thinking: {"type": "disabled"}`) gets an error. Set the effort instead: `low` is the fastest and uses the fewest tokens.
+No. MiniMax M4 always thinks, and a request that turns thinking off (`reasoning_effort: "none"`, or `thinking: {"type": "disabled"}`) runs at `low`, the fastest level that uses the fewest tokens.
 
 ### How is it billed?
 

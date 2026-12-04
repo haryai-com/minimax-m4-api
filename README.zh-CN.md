@@ -122,7 +122,7 @@ M4 每次都会先思考，思考消耗的 token 也算在 `max_tokens` 里。�
 
 ### 可以关掉思考吗？
 
-不可以。MiniMax M4 每次都会思考，请求里关闭思考（`reasoning_effort: "none"` 或 `thinking: {"type": "disabled"}`）会报错。可以调低思考深度：`low` 最快，消耗的 token 也最少。
+不可以。MiniMax M4 每次都会思考，请求里关闭思考（`reasoning_effort: "none"` 或 `thinking: {"type": "disabled"}`）会按 `low` 处理，这是最快、最省 token 的一档。
 
 ### 怎么计费？
 
