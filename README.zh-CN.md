@@ -134,7 +134,7 @@ M4 每次都会先思考，思考消耗的 token 也算在 `max_tokens` 里。�
 
 ## 关于
 
-HaryAI 是独立的服务，和 MiniMax 没有关联。模型页面：[HaryAI 上的 MiniMax M4](https://haryai.com/zh/minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=minimax-m4-api)。
+HaryAI 是独立的服务，和 MiniMax 没有关联。模型页面：[HaryAI 上的 MiniMax M4](https://haryai.com/zh/minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=minimax-m4-api)。和 Claude 的对比见 [MiniMax M4 和 Claude Opus 5.5 对比](https://haryai.com/zh/minimax-m4-vs-claude-opus-5-5?utm_source=github&utm_medium=readme&utm_campaign=minimax-m4-api)，并排列出价格和 MiniMax 公布的测试成绩。
 
 MIT 许可，见 [LICENSE](LICENSE)。
 

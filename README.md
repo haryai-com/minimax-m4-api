@@ -134,7 +134,7 @@ Sign up at [haryai.com](https://haryai.com/en/signup?utm_source=github&utm_mediu
 
 ## About
 
-HaryAI is a separate service, not affiliated with MiniMax. Model page: [MiniMax M4 on HaryAI](https://haryai.com/en/minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=minimax-m4-api).
+HaryAI is a separate service, not affiliated with MiniMax. Model page: [MiniMax M4 on HaryAI](https://haryai.com/en/minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=minimax-m4-api). Against Claude: [MiniMax M4 vs Claude Opus 5.5](https://haryai.com/en/minimax-m4-vs-claude-opus-5-5?utm_source=github&utm_medium=readme&utm_campaign=minimax-m4-api), prices and MiniMax's published scores side by side.
 
 MIT. See [LICENSE](LICENSE).
 
