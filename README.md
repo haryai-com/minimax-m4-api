@@ -27,7 +27,7 @@ US dollars per 1M tokens, every hour, any context length.
 | MiniMax official | $0.8 | $3.1 | $0.05 |
 | HaryAI (12% off) | $0.704 | $2.728 | $0.044 |
 
-Pay as you go: top up $10 / $25 / $50 / $100 / $250. A balance can be used for 6 months. A verified new account gets $0.35 of balance to try it. Prices as of 2026-12-04; the live list is [haryai.com/llms.txt](https://haryai.com/llms.txt).
+Pay as you go: top up $10 / $25 / $50 / $100 / $250. A balance can be used for 6 months. A verified new account gets $0.35 of balance to try it. Prices as of 2026-12-06; the live list is [haryai.com/llms.txt](https://haryai.com/llms.txt).
 
 ## Claude Code
 
@@ -138,4 +138,4 @@ HaryAI is a separate service, not affiliated with MiniMax. Model page: [MiniMax 
 
 MIT. See [LICENSE](LICENSE).
 
-<!-- Generated on 2026-12-04 from HaryAI's price catalog and model file. Don't edit by hand. -->
+<!-- Generated on 2026-12-06 from HaryAI's price catalog and model file. Don't edit by hand. -->
