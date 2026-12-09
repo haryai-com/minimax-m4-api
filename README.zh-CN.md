@@ -66,6 +66,9 @@ base_url = "https://api.haryai.com/v1"
 wire_api = "responses"
 experimental_bearer_token = "<your HaryAI key>"
 model_catalog_url = "https://api.haryai.com/v1/models"
+
+[features]
+image_generation = false
 ```
 
 ## 在自己的代码里调用
