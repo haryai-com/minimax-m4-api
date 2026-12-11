@@ -69,6 +69,10 @@ model_catalog_url = "https://api.haryai.com/v1/models"
 
 [features]
 image_generation = false
+
+[memories]
+extract_model = "deepseek-flash"
+consolidation_model = "deepseek-flash"
 ```
 
 ## 在自己的代码里调用
