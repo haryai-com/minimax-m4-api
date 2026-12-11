@@ -27,7 +27,7 @@ MiniMax M4 是 MiniMax 的旗舰模型，擅长长时间写代码和跑 Agent。
 | MiniMax 官方 | $0.8 | $3.1 | $0.05 |
 | HaryAI（88 折） | $0.704 | $2.728 | $0.044 |
 
-按量付费，充值档位为 $10 / $25 / $50 / $100 / $250，余额 6 个月内有效。新账号验证邮箱后送 $0.35 余额试用。价格截至 2026-12-09，最新价格见 [haryai.com/llms.txt](https://haryai.com/llms.txt)。
+按量付费，充值档位为 $10 / $25 / $50 / $100 / $250，余额 6 个月内有效。新账号验证邮箱后送 $0.35 余额试用。价格截至 2026-12-11，最新价格见 [haryai.com/llms.txt](https://haryai.com/llms.txt)。
 
 ## Claude Code
 
@@ -52,7 +52,7 @@ MiniMax M4 是 MiniMax 的旗舰模型，擅长长时间写代码和跑 Agent。
 
 ## Codex
 
-把下面这段写进 `~/.codex/config.toml`，填入你的 key，然后完全退出 Codex 再重新打开。HaryAI 的模型目录会让 MiniMax-M4 和它的思考深度出现在 Codex 的模型菜单里。
+把下面这段写进 `~/.codex/config.toml`，填入你的 key，然后完全退出 Codex 再重新打开。Codex 用的是这个文件里写的模型（`model = "MiniMax-M4"`），它自己的模型菜单显示「自定义」，这是正常的；在那里选的模型会发到 OpenAI，请求会失败。
 
 ```toml
 model = "MiniMax-M4"
@@ -141,4 +141,4 @@ HaryAI 是独立的服务，和 MiniMax 没有关联。模型页面：[HaryAI �
 
 MIT 许可，见 [LICENSE](LICENSE)。
 
-<!-- 2026-12-09 由 HaryAI 的价格目录和模型文件生成，请勿手改。 -->
+<!-- 2026-12-11 由 HaryAI 的价格目录和模型文件生成，请勿手改。 -->

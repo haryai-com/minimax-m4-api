@@ -27,7 +27,7 @@ US dollars per 1M tokens, every hour, any context length.
 | MiniMax official | $0.8 | $3.1 | $0.05 |
 | HaryAI (12% off) | $0.704 | $2.728 | $0.044 |
 
-Pay as you go: top up $10 / $25 / $50 / $100 / $250. A balance can be used for 6 months. A verified new account gets $0.35 of balance to try it. Prices as of 2026-12-09; the live list is [haryai.com/llms.txt](https://haryai.com/llms.txt).
+Pay as you go: top up $10 / $25 / $50 / $100 / $250. A balance can be used for 6 months. A verified new account gets $0.35 of balance to try it. Prices as of 2026-12-11; the live list is [haryai.com/llms.txt](https://haryai.com/llms.txt).
 
 ## Claude Code
 
@@ -52,7 +52,7 @@ Add this to `~/.claude/settings.json` and put your HaryAI key in place of `<your
 
 ## Codex
 
-Add this to `~/.codex/config.toml` and put in your key. Quit Codex completely and reopen it. HaryAI's model catalog lists MiniMax-M4 in Codex's model menu with its effort levels.
+Add this to `~/.codex/config.toml` and put in your key. Quit Codex completely and reopen it. Codex runs the model named in this file (`model = "MiniMax-M4"`). Its own model menu says Custom instead; that's normal, and a model picked there goes to OpenAI and fails.
 
 ```toml
 model = "MiniMax-M4"
@@ -141,4 +141,4 @@ HaryAI is a separate service, not affiliated with MiniMax. Model page: [MiniMax 
 
 MIT. See [LICENSE](LICENSE).
 
-<!-- Generated on 2026-12-09 from HaryAI's price catalog and model file. Don't edit by hand. -->
+<!-- Generated on 2026-12-11 from HaryAI's price catalog and model file. Don't edit by hand. -->
