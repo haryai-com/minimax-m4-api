@@ -27,7 +27,7 @@ MiniMax M4 是 MiniMax 的旗舰模型，擅长长时间写代码和跑 Agent。
 | MiniMax 官方 | $0.8 | $3.1 | $0.05 |
 | HaryAI（88 折） | $0.704 | $2.728 | $0.044 |
 
-按量付费，充值档位为 $10 / $25 / $50 / $100 / $250，余额 6 个月内有效。价格截至 2026-12-23，最新价格见 [haryai.com/llms.txt](https://haryai.com/llms.txt)。
+按量付费，充值档位为 $10 / $25 / $50 / $100 / $250，余额 6 个月内有效。价格截至 2026-12-24，最新价格见 [haryai.com/llms.txt](https://haryai.com/llms.txt)。
 
 ## Claude Code
 
@@ -40,6 +40,7 @@ MiniMax M4 是 MiniMax 的旗舰模型，擅长长时间写代码和跑 Agent。
     "ANTHROPIC_AUTH_TOKEN": "<your HaryAI key>",
     "ANTHROPIC_MODEL": "MiniMax-M4[1m]",
     "ANTHROPIC_DEFAULT_OPUS_MODEL": "MiniMax-M4[1m]",
+    "ANTHROPIC_DEFAULT_FABLE_MODEL": "MiniMax-M4[1m]",
     "ANTHROPIC_DEFAULT_SONNET_MODEL": "MiniMax-M4[1m]",
     "ANTHROPIC_DEFAULT_HAIKU_MODEL": "MiniMax-M4[1m]",
     "CLAUDE_CODE_EFFORT_LEVEL": "high",
@@ -145,4 +146,4 @@ HaryAI 是独立的服务，和 MiniMax 没有关联。模型页面：[HaryAI �
 
 MIT 许可，见 [LICENSE](LICENSE)。
 
-<!-- 2026-12-23 由 HaryAI 的价格目录和模型文件生成，请勿手改。 -->
+<!-- 2026-12-24 由 HaryAI 的价格目录和模型文件生成，请勿手改。 -->

@@ -27,7 +27,7 @@ US dollars per 1M tokens, every hour, any context length.
 | MiniMax official | $0.8 | $3.1 | $0.05 |
 | HaryAI (12% off) | $0.704 | $2.728 | $0.044 |
 
-Pay as you go: top up $10 / $25 / $50 / $100 / $250. A balance can be used for 6 months. Prices as of 2026-12-23; the live list is [haryai.com/llms.txt](https://haryai.com/llms.txt).
+Pay as you go: top up $10 / $25 / $50 / $100 / $250. A balance can be used for 6 months. Prices as of 2026-12-24; the live list is [haryai.com/llms.txt](https://haryai.com/llms.txt).
 
 ## Claude Code
 
@@ -40,6 +40,7 @@ Add this to `~/.claude/settings.json` and put your HaryAI key in place of `<your
     "ANTHROPIC_AUTH_TOKEN": "<your HaryAI key>",
     "ANTHROPIC_MODEL": "MiniMax-M4[1m]",
     "ANTHROPIC_DEFAULT_OPUS_MODEL": "MiniMax-M4[1m]",
+    "ANTHROPIC_DEFAULT_FABLE_MODEL": "MiniMax-M4[1m]",
     "ANTHROPIC_DEFAULT_SONNET_MODEL": "MiniMax-M4[1m]",
     "ANTHROPIC_DEFAULT_HAIKU_MODEL": "MiniMax-M4[1m]",
     "CLAUDE_CODE_EFFORT_LEVEL": "high",
@@ -145,4 +146,4 @@ HaryAI is a separate service, not affiliated with MiniMax. Model page: [MiniMax 
 
 MIT. See [LICENSE](LICENSE).
 
-<!-- Generated on 2026-12-23 from HaryAI's price catalog and model file. Don't edit by hand. -->
+<!-- Generated on 2026-12-24 from HaryAI's price catalog and model file. Don't edit by hand. -->
